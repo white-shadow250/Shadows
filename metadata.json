@@ -1,0 +1,6 @@
+{
+  "name": "Lost Alien Technology Explorer",
+  "description": "A sci-fi survival and tactical exploration game. Deploy a human crew to a procedurally generated alien planet, manage oxygen and energy, scan sectors, and use Gemini AI to decipher lost alien technology.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
